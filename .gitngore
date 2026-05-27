@@ -1,0 +1,10 @@
+# Compiled files
+*.exe
+*.out
+*.o
+
+# Build folders
+build/
+
+# Mac files
+.DS_Store
